@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Centralizar e automatizar a organização das corridas da ONG **Pernas Solidárias**, substituindo controles manuais em planilhas dispersas por um sistema único que garante justiça na distribuição de vagas (priorizando quem participou menos) e agilidade na montag\em das duplas.
+Centralizar e automatizar a organização das corridas da ONG **Pernas Solidárias**, substituindo controles manuais em planilhas dispersas por um sistema único que garante justiça na distribuição de vagas (priorizando quem participou menos) e agilidade na montagem das duplas.
 
 ---
 
